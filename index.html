@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Buzzword: AP and B style checks for Google Docs</title>
-  <meta name="description" content="Buzzword is a Chrome extension that checks Burlingame B story drafts in Google Docs against AP style and The B's house style. Rules only, no AI, no server.">
+  <meta name="description" content="Buzzword is a Chrome extension that checks Burlingame B story drafts in Google Docs against AP style and The B's house style, then helps you learn the rules in the Hive. Rules only, no AI, no server.">
   <meta name="theme-color" content="#f5b301">
   <link rel="icon" href="/assets/buzz-icon.svg" type="image/svg+xml">
   <link rel="icon" href="/assets/buzz-icon-512.png" type="image/png" sizes="512x512">
@@ -25,7 +25,8 @@
     <a class="brand" href="/"><img src="/assets/buzz-icon.svg" alt="" width="42" height="42"><span>Buzzword</span></a>
     <nav class="nav" aria-label="Main">
       <a class="nav-hide" href="#what-it-checks">What it checks</a>
-      <a href="#how-to-use">How to use</a>
+      <a href="#hive">The Hive</a>
+      <a class="nav-hide" href="#how-to-use">How to use</a>
       <a href="/privacy">Privacy</a>
       <a href="/support">Support</a>
     </nav>
@@ -38,7 +39,7 @@
     <div class="wrap">
       <div>
         <h1>A style check for B stories, right inside Google Docs.</h1>
-        <p class="lede">Buzzword reads your draft and checks it against AP style and The Burlingame B's house style. Easy fixes show up as normal Docs suggestions. Anything that needs a person gets a short note explaining why.</p>
+        <p class="lede">Buzzword reads your draft and checks it against AP style and The Burlingame B's house style. Easy fixes show up as normal Docs suggestions. Anything that needs a person gets a short note explaining why. Then the Hive, a quick quiz game, helps you learn the rules by heart.</p>
         <div class="hero-actions">
           <a class="btn" href="https://chromewebstore.google.com/detail/djdagkcdbdfonpfhhabflpdedgemkdnp">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fff"/><circle cx="12" cy="12" r="4.2" fill="#e0262d" stroke="#111" stroke-width="1.6"/><path d="M12 7.8h8.6M8.4 14.1 4 6.6M15.6 14.1 11.4 21.6" stroke="#111" stroke-width="1.6" fill="none"/></svg>
@@ -109,7 +110,7 @@
             <span class="tag">The B</span>
             <strong>Room number</strong><br>
             Write rooms as the building letter and number. <span class="fix">Add the building letter, like A112</span>
-            <div class="acts"><span>Why?</span><span>Find in doc</span><span>Ignore</span></div>
+            <div class="acts"><span>Why?</span><span>Find in doc</span><span>Ignore</span><span>Practice this rule</span></div>
           </div>
         </div>
       </div>
@@ -122,7 +123,7 @@
         <div class="shot">
           <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
           <img src="/assets/screenshot-1280x800.png" width="1280" height="800"
-               alt="A Google Docs article draft about a robotics team, with the Buzzword panel open on the right. The doc shows green suggestions such as Saturday, Nov. 15th changed to Nov. 15 and 12 p.m. changed to noon. The panel says it added 11 suggestions and lists 4 things that need the writer, starting with a card titled Room number.">
+               alt="A Google Docs article draft about a robotics team, with the Buzzword panel open on the right. The doc shows green suggestions such as Saturday, Nov. 15th changed to Nov. 15, Over changed to More than, 12 p.m. changed to noon, and Calif. removed after Santa Clara. The panel has a Visit the hive button, says it added 11 suggestions, and lists 4 things that need the writer, starting with a card titled Room number that has a Practice this rule link.">
         </div>
         <figcaption>Buzzword adds safe fixes to the doc as suggestions and lists the rest in its panel. The names in this sample story are made up.</figcaption>
       </figure>
@@ -133,17 +134,18 @@
     <div class="wrap">
       <div class="section-intro">
         <h2>Two kinds of fixes</h2>
-        <p>Some style fixes are always right. Others depend on what you meant. Buzzword handles them differently.</p>
+        <p>Buzzword knows 48 rules from AP style and The B's own style guide: dates, times, numbers, places, people, quotes, punctuation, sports and word choice. Some fixes are always right. Others depend on what you meant, so Buzzword handles them differently.</p>
       </div>
 
       <div class="split">
         <article class="kind kind-auto">
           <h3>Safe fixes become suggestions</h3>
-          <p>Dates, times, numbers and state names that are always written one way get added as regular Google Docs suggestions. Accept or reject them like any other edit.</p>
+          <p>Dates, times, numbers, places and word swaps that are always written one way get added as regular Google Docs suggestions. Accept or reject them like any other edit.</p>
           <ul class="swaps">
             <li><del>12 p.m.</del> <ins>noon</ins> <small>Times</small></li>
             <li><del>Saturday, Nov. 15th</del> <ins>Nov. 15</ins> <small>Dates</small></li>
-            <li><del>Calif.</del> <ins>California</ins> <small>States</small></li>
+            <li><del>Reno, Nev.</del> <ins>Reno, Nevada</ins> <small>States</small></li>
+            <li>Santa Clara<del>, Calif.</del> <small>California places</small></li>
           </ul>
         </article>
 
@@ -153,6 +155,7 @@
           <ul class="swaps">
             <li>Room numbers without a building letter <small>The B</small></li>
             <li>Courtesy titles like Mr. or Mrs. <small>The B</small></li>
+            <li>A quote that uses "says" instead of "said" <small>The B</small></li>
           </ul>
         </article>
       </div>
@@ -167,9 +170,46 @@
           <p>It checks the text between the "Article Draft" heading and the "Otter link + Notes" section of The B's template. The header table and your source notes are never read or changed.</p>
         </div>
         <div>
+          <h3>It reads the context</h3>
+          <p>It leaves the state off California cities but spells it out elsewhere. It also leaves word choice alone inside quotes, so people keep their own words.</p>
+        </div>
+        <div>
           <h3>No means no</h3>
           <p>Reject a suggestion or ignore a card and Buzzword won't bring it up again on that document.</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-hive" id="hive">
+    <div class="wrap">
+      <div class="section-intro">
+        <h2>The Hive: learn the rules by heart <span class="bee-trail" aria-hidden="true"><img src="/assets/bee-mini.svg" alt="" width="72" height="56"></span></h2>
+        <p>The Hive is a quiz game for learning The B's style. Open it from <strong>Visit the hive</strong> in the panel, or from <strong>Practice this rule</strong> on any card.</p>
+      </div>
+
+      <figure class="shot-figure" style="margin:0">
+        <div class="shot">
+          <div class="shot-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <img src="/assets/hive-1280x800.png" width="1280" height="800" loading="lazy"
+               alt="The Hive: a board of honeycomb cells grouped by Dates, Times, Numbers, Places, People, Quotes and Punctuation. Some cells are partly full of honey and three glow red. A honey jar on the right reads 5 of 48 by heart, above a 4-day streak chip and a honey score of 340.">
+        </div>
+      </figure>
+
+      <div class="hive-grid">
+        <ul class="hive-list">
+          <li><strong>One cell per rule.</strong> Each cell fills a third at a time, at most once a day. A full cell means you got the rule right on three different days.</li>
+          <li><strong>Your mistakes come first.</strong> Rules Buzzword flagged in your own drafts glow red until you answer them correctly.</li>
+          <li><strong>Four kinds of questions:</strong> pick the right hex, drag the honey into the blanks, type the fix, or fill in two or three blanks in one sentence.</li>
+          <li><strong>Streaks, honey and sound.</strong> Three right answers in a row earn double honey. Buzzes and chimes play along, and the speaker button turns them off.</li>
+          <li><strong>Never in your way.</strong> Practice is optional. The Hive never blocks a check or a suggestion.</li>
+          <li><strong>Private.</strong> Progress stays in Chrome's storage: rule names, levels and scores, never your text. There are no leaderboards.</li>
+        </ul>
+        <figure class="round-figure">
+          <img src="/assets/hive-round-760x400.png" width="760" height="400" loading="lazy"
+               alt="A Hive question titled Spell out this month: The spring robotics showcase will be held, blank, after school. Three honey chips below read Apr. 17, Apr 17 and April 17.">
+          <figcaption>A drag-the-honey question. Every Hive question is checked against Buzzword's real rules, so the game never teaches something the checker would flag.</figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -186,20 +226,38 @@
         <li><h3>Pick what to check</h3><p>Choose <strong>Check whole story</strong>, or select a paragraph and choose <strong>Check selection</strong>.</p></li>
         <li><h3>Review the fixes</h3><p>Accept or reject the suggestions in the doc, and work through the cards in the panel.</p></li>
         <li><h3>Check again</h3><p>Run it once more to confirm everything's clean. Rejected fixes stay gone.</p></li>
+        <li><h3>Visit the hive</h3><p>Optional: practice the rules that came up in your draft so you catch them yourself next time.</p></li>
       </ol>
-      <p style="margin-top:2rem;font-size:1rem">The first time, Google will ask you to let Buzzword read and suggest edits to your Docs. That's how it adds suggestions.</p>
+      <p style="margin-top:2rem;font-size:1rem">The first time, Google's sign-in page will ask you to let Buzzword read and suggest edits to your Docs. That's how it adds suggestions.</p>
     </div>
   </section>
 
   <section class="section section-ink" id="privacy">
     <div class="wrap glance">
       <div>
-        <h2>Your drafts stay yours</h2>
+        <div class="jar-head">
+          <svg class="jar" viewBox="0 0 120 150" aria-hidden="true">
+            <defs><clipPath id="jar-body"><path d="M24 40h72c10 0 16 8 16 18v64c0 14-10 22-24 22H32c-14 0-24-8-24-22V58c0-10 6-18 16-18z"/></clipPath></defs>
+            <g clip-path="url(#jar-body)">
+              <path class="honey" d="M0 72q15-9 30 0t30 0 30 0 30 0V150H0z"/>
+            </g>
+            <path class="glass" d="M24 40h72c10 0 16 8 16 18v64c0 14-10 22-24 22H32c-14 0-24-8-24-22V58c0-10 6-18 16-18z"/>
+            <rect class="gloss" x="17" y="52" width="7" height="72" rx="3.5"/>
+            <rect class="lid" x="22" y="6" width="76" height="22" rx="6"/>
+            <rect class="lid-band" x="16" y="26" width="88" height="12" rx="5"/>
+            <path class="honey" d="M84 38h12v6c0 10-12 10-12 0z"/>
+            <path class="label" d="M60 80l19 11v22l-19 11-19-11V91z"/>
+            <text class="label-b" x="60" y="103">B</text>
+          </svg>
+          <h2>Your drafts stay yours</h2>
+        </div>
         <ul>
           <li>Your text is checked <strong>inside your browser</strong>.</li>
           <li>It's sent to <strong>only one place: Google's Docs API</strong>, to add suggestions to the same doc.</li>
           <li>There's <strong>no Buzzword server</strong>, no analytics, and no selling or sharing of data.</li>
           <li>Buzzword saves settings, document IDs, suggestion IDs, <strong>hashes</strong> of flags you rejected or ignored, and accept/reject counts per rule. <strong>It never saves your document text.</strong></li>
+          <li>Your <strong>Hive</strong> progress (cell levels, streak, honey and which rules came up) is kept in Chrome's storage. If Chrome sync is on, it follows you to your other computers through your own Google account. No leaderboards, no server.</li>
+          <li>Google's sign-in token lasts about an hour and is kept only in Chrome's session storage, which clears when Chrome closes.</li>
           <li>This website has no analytics or tracking either.</li>
         </ul>
         <a class="btn btn-honey" href="/privacy">Read the full privacy policy</a>
@@ -210,8 +268,8 @@
           <caption>What each permission is for</caption>
           <thead><tr><th scope="col">Permission</th><th scope="col">Why Buzzword needs it</th></tr></thead>
           <tbody>
-            <tr><td><code>identity</code></td><td>Google sign-in, so Buzzword can call the Docs API for you. Scope: <code>auth/documents</code>.</td></tr>
-            <tr><td><code>storage</code></td><td>Saves your settings, plus the document IDs, suggestion IDs and hashes described here.</td></tr>
+            <tr><td><code>identity</code></td><td>Opens Google's own sign-in page, so Buzzword can call the Docs API for you. Scope: <code>auth/documents</code>.</td></tr>
+            <tr><td><code>storage</code></td><td>Saves your settings, the document IDs, suggestion IDs and hashes described here, and your Hive progress. Holds the sign-in token in session storage.</td></tr>
             <tr><td><code>clipboardRead</code></td><td>Fallback for <strong>Check selection</strong> when Docs doesn't share your selection. Only when you click.</td></tr>
             <tr><td><code>clipboardWrite</code></td><td><strong>Show in doc</strong> copies the flagged phrase so you can find it with Cmd+F or Ctrl+F.</td></tr>
             <tr><td><code>docs.googleapis.com</code></td><td>Reads your draft and adds suggestions through Google's Docs API.</td></tr>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Buzzword privacy policy</title>
-  <meta name="description" content="How the Buzzword Chrome extension handles your Google Docs text: checked in your browser, sent only to Google's Docs API, never saved.">
+  <meta name="description" content="How the Buzzword Chrome extension handles your Google Docs text and Hive progress: checked in your browser, sent only to Google's Docs API, never saved.">
   <meta name="theme-color" content="#f5b301">
   <link rel="icon" href="/assets/buzz-icon.svg" type="image/svg+xml">
   <link rel="icon" href="/assets/buzz-icon-512.png" type="image/png" sizes="512x512">
@@ -22,7 +22,8 @@
     <a class="brand" href="/"><img src="/assets/buzz-icon.svg" alt="" width="42" height="42"><span>Buzzword</span></a>
     <nav class="nav" aria-label="Main">
       <a class="nav-hide" href="/#what-it-checks">What it checks</a>
-      <a href="/#how-to-use">How to use</a>
+      <a href="/#hive">The Hive</a>
+      <a class="nav-hide" href="/#how-to-use">How to use</a>
       <a href="/privacy" aria-current="page">Privacy</a>
       <a href="/support">Support</a>
     </nav>
@@ -41,7 +42,7 @@
   </div>
 
   <article class="prose">
-    <p class="effective"><em>Effective Nov. 24, 2026</em></p>
+    <p class="effective"><em>Effective Nov. 28, 2026</em></p>
 
     <p>Buzzword is a Chrome extension that checks Google Docs drafts against AP style and The Burlingame B's house style. It was made for the staff of The Burlingame B.</p>
 
@@ -53,7 +54,7 @@
       <li>Buzzword checks the text <strong>inside your browser</strong>, using rules only (no AI).</li>
       <li>The text is sent to <strong>only one place: Google's Docs API</strong>, to add suggestions to the same document.</li>
       <li>Buzzword has <strong>no server of its own</strong>. It never sends your text, your name or your email anywhere else, and it does not sell or share any data.</li>
-      <li>The panel loads its fonts from Google Fonts. That request does not include any document text.</li>
+      <li>The panel and the Hive page load their fonts from Google Fonts. That request does not include any document text.</li>
     </ul>
 
     <h2>What Buzzword saves</h2>
@@ -62,11 +63,12 @@
       <li>Your Buzzword settings.</li>
       <li>For each document you check: the document's ID, the IDs of suggestions Buzzword made, and short <strong>hashes</strong> of the flags you rejected or ignored, so they aren't suggested again. A hash cannot be turned back into your text.</li>
       <li>Counts of how many suggestions were accepted or rejected for each rule.</li>
+      <li>Your <strong>Hive</strong> progress: how full each rule's cell is, your streak, your honey score, whether sound is on, and which rules came up in your checks (rule names and counts only, never your text). It's kept in Chrome's extension storage. If Chrome sync is on, Chrome copies it to your own Google account so it follows you to your other computers. No one else can see it: there are no leaderboards and nothing is sent to a server.</li>
     </ul>
     <p>Buzzword never saves the text of your documents. To delete everything Buzzword has saved, remove the extension from Chrome.</p>
 
     <h2>Google sign-in</h2>
-    <p>Buzzword uses Chrome's Google sign-in to get permission to read and suggest edits to your Google Docs (the <code>documents</code> scope). Chrome keeps the sign-in token, and Buzzword only uses it to call the Google Docs API.</p>
+    <p>Buzzword opens Google's own sign-in page to get permission to read and suggest edits to your Google Docs (the <code>documents</code> scope). Buzzword never sees your password. Google gives Buzzword an access token that lasts about an hour. Buzzword keeps it only in Chrome's temporary session storage, which is cleared when Chrome closes, and only uses it to call the Google Docs API.</p>
     <p>Buzzword's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
     <h2>Clipboard</h2>
