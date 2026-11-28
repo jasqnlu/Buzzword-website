@@ -1,6 +1,6 @@
 # Buzzword website
 
-Public homepage, privacy policy and support page for the Buzzword Chrome extension.
+Public homepage, privacy policy and support page for the Buzzword Chrome extension (version 0.2.0, with the Hive).
 Plain HTML and CSS, no build step. Deployed on Vercel.
 
 | Page | URL | Used by |
@@ -24,6 +24,7 @@ python3 -m http.server 4321
 (Locally, open `/privacy.html`. The extensionless `/privacy` only works on Vercel.)
 
 ## Rules for edits
-- The privacy facts must match the extension code and the Web Store Privacy tab.
+- The privacy facts must match the extension code and the Web Store Privacy tab. `privacy.html` must say the same thing as `PRIVACY.md` in the Buzzword repo, word for word.
+- Screenshots in `assets/` come from the Buzzword repo's `docs/images/` (`check.png`, `hive.png`, `round.png`).
 - No analytics. If any are ever added, the privacy policy has to say so.
 - Made-up names only. Don't quote the AP Stylebook or link to AP pages.

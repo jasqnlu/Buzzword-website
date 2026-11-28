@@ -135,7 +135,7 @@ ins { color: var(--green); text-decoration: underline; text-decoration-color: va
 .draft-card strong { font-weight: 800; }
 .draft-card .tag { float: right; font: 700 .75rem/1 var(--sans); border: 1.5px solid #999; border-radius: 4px; padding: .2rem .35rem; }
 .draft-card .fix { color: var(--red-ink); font-weight: 600; }
-.draft-card .acts { display: flex; gap: 1rem; margin-top: .45rem; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
+.draft-card .acts { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-top: .45rem; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; }
 
 /* bee animation: one entrance on load, then idle wings */
 .bee .bee-fill { fill: var(--honey); }
@@ -210,13 +210,13 @@ figcaption { font: 400 .95rem/1.5 var(--sans); margin-top: 1.2rem; color: #333; 
 .swaps li:last-child { border-bottom: 0; padding-bottom: 0; }
 .swaps small { font: 600 .82rem/1 var(--sans); color: #555; margin-left: auto; }
 
-.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin-top: 3rem; }
+.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin-top: 3rem; }
 .facts h3 { font-size: 1.1rem; display: flex; align-items: center; gap: .55rem; }
 .facts h3::before { content: ""; flex: none; width: 1.1rem; height: 1.25rem; background: var(--ink); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
 .facts p { font-size: 1rem; margin: 0; }
 
 /* how to use: a real sequence, so numbered */
-.steps { list-style: none; padding: 0; margin: 0; counter-reset: step; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.25rem; position: relative; }
+.steps { list-style: none; padding: 0; margin: 0; counter-reset: step; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.25rem; position: relative; }
 .steps::before { content: ""; position: absolute; left: 2rem; right: 2rem; top: 1.75rem; border-top: 3px dotted var(--ink); }
 .steps li { counter-increment: step; position: relative; }
 .steps li::before {
@@ -288,6 +288,7 @@ figcaption { font: 400 .95rem/1.5 var(--sans); margin-top: 1.2rem; color: #333; 
   .steps::before { display: none; }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .glance { grid-template-columns: minmax(0, 1fr); }
+  .hive-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 760px) {
@@ -314,3 +315,25 @@ figcaption { font: 400 .95rem/1.5 var(--sans); margin-top: 1.2rem; color: #333; 
   .perm td + td { margin-top: .3rem; }
   .page-head .wrap { flex-direction: column; align-items: flex-start; }
 }
+
+/* ---------------------------------------------------------------- the Hive */
+
+.section-hive {
+  background:
+    radial-gradient(circle at 85% 10%, #fff8dc 0 18rem, transparent 18rem),
+    linear-gradient(180deg, var(--honey-pale), #ffe9a3);
+}
+.hive-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); margin-top: 3rem; align-items: start; }
+.hive-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.hive-list li { position: relative; padding-left: 1.9rem; font-size: 1.05rem; }
+.hive-list li::before {
+  content: ""; position: absolute; left: 0; top: .3rem; width: 1.1rem; height: 1.25rem;
+  background: var(--ink);
+  clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.hive-list li::after {
+  content: ""; position: absolute; left: .2rem; top: .52rem; width: .7rem; height: .8rem;
+  background: var(--honey); clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+}
+.round-figure { margin: 0; }
+.round-figure img { border: var(--line); border-radius: 16px; box-shadow: var(--shadow); }
