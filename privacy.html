@@ -42,7 +42,7 @@
   </div>
 
   <article class="prose">
-    <p class="effective"><em>Effective Dec. 3, 2026</em></p>
+    <p class="effective"><em>Effective Dec. 29, 2026</em></p>
 
     <p>Buzzword is a Chrome extension that checks Google Docs drafts against AP style and The Burlingame B's house style. It was made for the staff of The Burlingame B.</p>
 
@@ -67,9 +67,30 @@
     </ul>
     <p>Buzzword never saves the text of your documents. To delete everything Buzzword has saved, remove the extension from Chrome.</p>
 
+    <h2>How Buzzword protects your data</h2>
+    <p>These protections apply to all the Google user data Buzzword handles, including your document text and your Google access token:</p>
+    <ul>
+      <li><strong>Encryption in transit:</strong> Buzzword connects to Google sign-in and the Google Docs API only over HTTPS, which encrypts your document text and access token while they travel.</li>
+      <li><strong>No copies of your documents:</strong> your text is checked in your browser's memory. Buzzword never saves it or sends it to the developer, so the developer has no copy to read, lose or leak.</li>
+      <li><strong>Access token kept in memory:</strong> the token is held in Chrome's session storage, which stays in memory and isn't written to disk by Buzzword. The web pages you visit can't read it.</li>
+      <li><strong>Limited access:</strong> Buzzword asks for one Google permission, the <code>documents</code> scope. It reads a document only when you click a Buzzword button to check it or suggest a fix.</li>
+      <li><strong>Little saved data:</strong> the items listed under "What Buzzword saves" stay in Chrome's extension storage, which websites and other extensions can't read. If Chrome sync is on, Chrome also copies your settings and Hive progress to your own Google account. Buzzword doesn't add its own encryption to them, so anyone who can use your computer account may be able to see them. They never include document text or your access token.</li>
+    </ul>
+
+    <h2>How long data is kept, and how to delete it</h2>
+    <ul>
+      <li><strong>Document text</strong> is never saved. The panel holds the phrases it flagged in memory while it's open, so it can show them to you.</li>
+      <li><strong>The access token</strong> expires after about an hour and is cleared when Chrome closes.</li>
+      <li><strong>Saved settings, IDs, hashes, counts and Hive progress</strong> stay until you remove the extension from Chrome.</li>
+      <li>You can take away Buzzword's access to your Google Docs at any time at <a href="https://myaccount.google.com/connections">https://myaccount.google.com/connections</a>.</li>
+    </ul>
+
+    <h2>AI and machine learning</h2>
+    <p>Buzzword does not use AI or machine learning models, and it does not connect to any AI service. Google user data, including data from Google Workspace APIs, is never used to create, develop, improve or train AI or machine learning models, and is never transferred or sold to anyone for that purpose. This covers raw, aggregated, anonymized and derived data.</p>
+
     <h2>Google sign-in</h2>
     <p>Buzzword opens Google's own sign-in page to get permission to read and suggest edits to your Google Docs (the <code>documents</code> scope). Buzzword never sees your password. Google gives Buzzword an access token that lasts about an hour. Buzzword keeps it only in Chrome's temporary session storage, which is cleared when Chrome closes, and only uses it to call the Google Docs API.</p>
-    <p>Buzzword's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>Buzzword's use and transfer of information received from Google APIs, including Google Workspace scopes, adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
     <h2>Clipboard</h2>
     <p><strong>Show in doc</strong> copies the flagged phrase so you can find it with Find (Cmd+F or Ctrl+F). <strong>Check selection</strong> may read the text you copied, as described above. Buzzword uses the clipboard only when you click one of these buttons.</p>
